@@ -6,32 +6,32 @@ export function createMemories(container) {
 
   const memories = [
     {
-      image: '/images/memories/memory-01.jpg',
+      image: import.meta.env.BASE_URL + 'images/memories/memory-01.jpg',
       title: 'ذكرى جميلة',
       caption: 'اكتب هنا تعليق الذكرى الأولى'
     },
     {
-      image: '/images/memories/memory-02.jpg',
+      image: import.meta.env.BASE_URL + 'images/memories/memory-02.jpg',
       title: 'لحظة مميزة',
       caption: 'اكتب هنا تعليق الذكرى الثانية'
     },
     {
-      image: '/images/memories/memory-03.jpg',
+      image: import.meta.env.BASE_URL + 'images/memories/memory-03.jpg',
       title: 'تفاصيل صغيرة',
       caption: 'اكتب هنا تعليق الذكرى الثالثة'
     },
     {
-      image: '/images/memories/memory-04.jpg',
+      image: import.meta.env.BASE_URL + 'images/memories/memory-04.jpg',
       title: 'يوم لا يُنسى',
       caption: 'اكتب هنا تعليق الذكرى الرابعة'
     },
     {
-      image: '/images/memories/memory-05.jpg',
+      image: import.meta.env.BASE_URL + 'images/memories/memory-05.jpg',
       title: 'ابتسامة',
       caption: 'اكتب هنا تعليق الذكرى الخامسة'
     },
     {
-      image: '/images/memories/memory-06.jpg',
+      image: import.meta.env.BASE_URL + 'images/memories/memory-06.jpg',
       title: 'من أجمل اللحظات',
       caption: 'اكتب هنا تعليق الذكرى السادسة'
     }

@@ -25,7 +25,7 @@ export function createLetter(container) {
   // AUDIO
   // =========================================
 
-  const audio = new Audio('/audio/voice-message.mp3');
+  const audio = new Audio(import.meta.env.BASE_URL + 'audio/voice-message.ogg');
   audio.preload = 'metadata';
 
   // =========================================
@@ -725,7 +725,7 @@ export function createLetter(container) {
 
   audio.addEventListener('error', () => {
     playLabel.textContent = 'ملف التسجيل غير موجود';
-    console.error('BOBTY: Check public/audio/voice-message.mp3');
+    console.error('BOBTY: Check public/audio/voice-message.ogg');
   });
 
   // =========================================

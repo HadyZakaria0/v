@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import { gsap } from 'gsap';
 import './style.css';
 
-import { createGarden } from './scenes/garden.js';
+import { createGarden } from './scenes/Garden.js';
 import { createMemories } from './scenes/memories.js';
 import { createLetter } from './scenes/letter.js';
 import { createUniverse } from './scenes/universe.js';
